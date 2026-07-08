@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Highland Eagles Fixtures//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/London
+X-LIC-LOCATION:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=3
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=10
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1-highland-eagles@scottishrugby-fixtures
+DTSTAMP:20260702T000000Z
+DTSTART;TZID=Europe/London:20260822T140000
+DTEND;TZID=Europe/London:20260822T160000
+SUMMARY:Highland Eagles vs Mackie RFC
+DESCRIPTION:inspiresport Boy's U18 National 1 Youth League Round 1
+LOCATION:Highland Eagles (Home)
+END:VEVENT
+BEGIN:VEVENT
+UID:2-highland-eagles@scottishrugby-fixtures
+DTSTAMP:20260702T000000Z
+DTSTART;TZID=Europe/London:20260829T140000
+DTEND;TZID=Europe/London:20260829T160000
+SUMMARY:Dumfries Saints RFC vs Highland Eagles
+DESCRIPTION:inspiresport Boy's U18 National 1 Youth League Round 2
+LOCATION:Dumfries Saints RFC (Home)
+END:VEVENT
+BEGIN:VEVENT
+UID:3-highland-eagles@scottishrugby-fixtures
+DTSTAMP:20260702T000000Z
+DTSTART;TZID=Europe/London:20260912T140000
+DTEND;TZID=Europe/London:20260912T160000
+SUMMARY:Highland Eagles vs West of Scotland FC
+DESCRIPTION:inspiresport Boy's U18 National 1 Youth League Round 3
+LOCATION:Highland Eagles (Home)
+END:VEVENT
+BEGIN:VEVENT
+UID:4-highland-eagles@scottishrugby-fixtures
+DTSTAMP:20260702T000000Z
+DTSTART;TZID=Europe/London:20260926T140000
+DTEND;TZID=Europe/London:20260926T160000
+SUMMARY:Currie Chieftains vs Highland Eagles
+DESCRIPTION:inspiresport Boy's U18 National 1 Youth League Round 4
+LOCATION:Currie Chieftains (Home)
+END:VEVENT
+BEGIN:VEVENT
+UID:5-highland-eagles@scottishrugby-fixtures
+DTSTAMP:20260702T000000Z
+DTSTART;TZID=Europe/London:20261024T140000
+DTEND;TZID=Europe/London:20261024T160000
+SUMMARY:Mackie RFC vs Highland Eagles
+DESCRIPTION:inspiresport Boy's U18 National 1 Youth League Round 6
+LOCATION:Mackie RFC (Home)
+END:VEVENT
+BEGIN:VEVENT
+UID:6-highland-eagles@scottishrugby-fixtures
+DTSTAMP:20260702T000000Z
+DTSTART;TZID=Europe/London:20261108T140000
+DTEND;TZID=Europe/London:20261108T160000
+SUMMARY:Highland Eagles vs Dumfries Saints RFC
+DESCRIPTION:inspiresport Boy's U18 National 1 Youth League Round 7
+LOCATION:Highland Eagles (Home)
+END:VEVENT
+BEGIN:VEVENT
+UID:7-highland-eagles@scottishrugby-fixtures
+DTSTAMP:20260702T000000Z
+DTSTART;TZID=Europe/London:20261114T140000
+DTEND;TZID=Europe/London:20261114T160000
+SUMMARY:West of Scotland FC vs Highland Eagles
+DESCRIPTION:inspiresport Boy's U18 National 1 Youth League Round 8
+LOCATION:West of Scotland FC (Home)
+END:VEVENT
+BEGIN:VEVENT
+UID:8-highland-eagles@scottishrugby-fixtures
+DTSTAMP:20260702T000000Z
+DTSTART;TZID=Europe/London:20261128T140000
+DTEND;TZID=Europe/London:20261128T160000
+SUMMARY:Highland Eagles vs Currie Chieftains
+DESCRIPTION:inspiresport Boy's U18 National 1 Youth League Round 9
+LOCATION:Highland Eagles (Home)
+END:VEVENT
+END:VCALENDAR
